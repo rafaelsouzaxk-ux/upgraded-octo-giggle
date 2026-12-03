@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">NEXUS REBOOT X</string>
+    <string name="filter_name">NEXUS Filtro de tela</string>
+    <string name="filter_desc">Desenha uma película de cor (noturno, cinema, escurecer) sobre a tela. Não lê nem controla o conteúdo dos apps.</string>
+</resources>
